@@ -1,0 +1,13 @@
+# Dependencias (esta es la más importante, es muy pesada)
+node_modules/
+
+# Variables de entorno (donde guardas contraseñas de DB)
+.env
+
+# Archivos de registro/errores
+npm-debug.log*
+yarn-error.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
